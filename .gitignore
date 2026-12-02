@@ -11,6 +11,7 @@ coverage/
 build/
 dist/
 src/pyams_apm.egg-info/
+src/*.dist-info/
 
 # Misc
 .DS_Store
