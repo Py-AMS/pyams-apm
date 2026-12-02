@@ -7,7 +7,8 @@ Introduction
 
 This package is composed of a set of utility functions, usable into any Pyramid application.
 
-    >>> from pyramid.testing import setUp, tearDown, DummyRequest
+    >>> from pyramid.testing import setUp, tearDown
+    >>> from pyams_utils.testing import DummyRequest
     >>> config = setUp(hook_zca=True)
     >>> config.registry.settings['elasticapm.service_version'] = 'pyams_apm'
 

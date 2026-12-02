@@ -1,0 +1,78 @@
+#
+# Copyright (c) 2015-2019 Thierry Florac <tflorac AT ulthar.net>
+# All Rights Reserved.
+#
+# This software is subject to the provisions of the Zope Public License,
+# Version 2.1 (ZPL).  A copy of the ZPL should accompany this distribution.
+# THIS SOFTWARE IS PROVIDED "AS IS" AND ANY AND ALL EXPRESS OR IMPLIED
+# WARRANTIES ARE DISCLAIMED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+# WARRANTIES OF TITLE, MERCHANTABILITY, AGAINST INFRINGEMENT, AND FITNESS
+# FOR A PARTICULAR PURPOSE.
+#
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyams_apm"
+version = "3.0.0"
+description = "PyAMS extension package for Elastic APM integration"
+readme = {file = "docs/README.rst", content-type = "text/x-rst"}
+license = {text = "ZPL"}
+authors = [
+    {name = "Thierry Florac", email = "tflorac@ulthar.net"},
+]
+keywords = ["Pyramid", "PyAMS"]
+classifiers = [
+    "License :: OSI Approved :: Zope Public License",
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python",
+    "Framework :: Pyramid",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "elastic-apm",
+    "importlib_metadata",
+    "pyramid >= 2.0.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pyramid",
+    "elastic-apm",
+]
+
+[project.urls]
+Homepage = "https://pyams.readthedocs.io"
+
+[tool.hatch.build.targets.wheel]
+sources = ["src"]
+packages = ["src/pyams_apm"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/",
+    "docs/",
+    "MANIFEST.in",
+]
+
+[tool.hatch.build]
+include = [
+    "*.zcml",
+    "*.txt",
+    "*.pt",
+    "*.pot",
+    "*.po",
+    "*.mo",
+    "*.png",
+    "*.gif",
+    "*.jpeg",
+    "*.jpg",
+    "*.css",
+    "*.js",
+]
+exclude = [
+    "*~",
+]
