@@ -1,6 +1,10 @@
 Changelog
 =========
 
+3.0.3
+-----
+ - updated Buildout and Gitlab-CI configuration
+
 3.0.2
 -----
  - updated Gitlab-CI rules to be able to specify an alternative Sonar server
